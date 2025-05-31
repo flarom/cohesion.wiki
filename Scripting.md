@@ -157,3 +157,27 @@ Type: ${data.types.map(t => t.type.name).join(", ")}
     addblockcontent("pokemon-info", info);
 });
 ```
+
+### Get Field Value
+The `getfieldvalue` function allows you to get the text from a `<input>` field.
+
+**Syntax**
+
+`getfieldvalue(ID = "Any text string");`
+
+**Example**
+
+Let's first create a HTML field:
+
+```Markdown
+<input id="my-field">
+```
+
+You can also declare that this field is a text field by using the `type="text"` attribute, but it's not necessary.
+
+Now that we have a text field, we can take this fields value by using the `getfieldvalue` function:
+
+```JavaScript
+const fieldText = getfieldvalue("my-field");
+notify(fieldText);
+```
