@@ -1,5 +1,5 @@
-[Home](https://github.com/flarom/cohesion/wiki)
+[🏠 Home](https://github.com/flarom/cohesion/wiki)
 
 ***
 
-[Cohesion](https://flarom.github.io/cohesion)
+[📔 Cohesion](https://flarom.github.io/cohesion)
