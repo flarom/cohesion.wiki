@@ -4,4 +4,5 @@
 
 ***
 
-[📔 Cohesion](https://flarom.github.io/cohesion)
+[📔 Cohesion Web](https://flarom.github.io/cohesion)
+[🖥 Cohesion Desktop](https://github.com/flarom/cohesion/releases/tag/v1.0.0)
