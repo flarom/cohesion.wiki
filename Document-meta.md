@@ -84,14 +84,14 @@ banner: https://placewaifu.com/image/1920
 ```
 
 #### List of cohesion default banners
-| File path                | Image                               | Author   |
-| ------------------------ | ----------------------------------- | -------- |
-| `cohesion/banners/1.png` | ![Banner 1](cohesion/banners/1.png) | Flarom   |
-| `cohesion/banners/2.png` | ![Banner 2](cohesion/banners/2.png) | Flarom   |
-| `cohesion/banners/3.png` | ![Banner 3](cohesion/banners/3.png) | Flarom   |
-| `cohesion/banners/4.png` | ![Banner 4](cohesion/banners/4.png) | Flarom   |
-| `cohesion/banners/5.png` | ![Banner 5](cohesion/banners/5.png) | Flarom   |
-| `cohesion/banners/6.png` | ![Banner 6](cohesion/banners/6.png) | Flarom   |
+| File path                | Image                                                                 | Author   |
+| ------------------------ | --------------------------------------------------------------------- | -------- |
+| `cohesion/banners/1.png` | ![Banner 1](https://flarom.github.io/cohesion/cohesion/banners/1.png) | Flarom   |
+| `cohesion/banners/2.png` | ![Banner 2](https://flarom.github.io/cohesion/cohesion/banners/2.png) | Flarom   |
+| `cohesion/banners/3.png` | ![Banner 3](https://flarom.github.io/cohesion/cohesion/banners/3.png) | Flarom   |
+| `cohesion/banners/4.png` | ![Banner 4](https://flarom.github.io/cohesion/cohesion/banners/4.png) | Flarom   |
+| `cohesion/banners/5.png` | ![Banner 5](https://flarom.github.io/cohesion/cohesion/banners/5.png) | Flarom   |
+| `cohesion/banners/6.png` | ![Banner 6](https://flarom.github.io/cohesion/cohesion/banners/6.png) | Flarom   |
 
 ### Editor
 The `editor` attribute is used to declare what editor was used to create this document.
