@@ -47,6 +47,8 @@ date: 05/06/2025 14:28
 
 You can search for a document by it's date by prefixing `@` at the start of the search query.
 
+[Learn more about date and time syntax](https://github.com/flarom/cohesion/wiki/Time-Formatting)
+
 ### Tags
 The `tags` attribute is used to declare the document tags. Tags are used to better categorize documents with short text strings.
 
