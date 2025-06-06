@@ -1,6 +1,4 @@
-# Cohesion
-
-Cohesion is a free and opensource markdown text editor.
+![cohesion wiki banner](https://github.com/flarom/cohesion/blob/main/cohesion/wiki/wikibanner.png)
 
 ## Pages
 - [Cohesion Markdown syntax](https://github.com/flarom/cohesion/wiki/Cohesion-Markdown-syntax)  
