@@ -191,13 +191,17 @@ The `strftime` parser converts an explicit date and time format string into the 
 
 `strftime(format = "Any strftime string");`
 
-**Example**
+**Examples**
 
 ```JavaScript
 const hours = strftime('%H');
 const minutes = strftime('%M');
 
 notify(`The time is ${hours} hours and ${minutes} minutes`);
+```
+
+```JavaScript
+notify(strftime('The time is %H hours and %M minutes'));
 ```
 
 Read [Time Formatting](https://github.com/flarom/cohesion/wiki/Time-Formatting) to learn more about the `strftime` syntax.
