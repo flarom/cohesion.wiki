@@ -7,7 +7,7 @@ Script blocks are created simply by titling a codeblock as "JavaScript" or "JS",
 
 ***
 
-## Available script functions
+## Functions
 
 ### Notify
 
@@ -181,3 +181,23 @@ Now that we have a text field, we can take this fields value by using the `getfi
 const fieldText = getfieldvalue("my-field");
 notify(fieldText);
 ```
+
+## Parsers
+
+### StrfTime
+The `strftime` parser converts an explicit date and time format string into the current date and time.
+
+**Syntax**
+
+`strftime(format = "Any strftime string");`
+
+**Example**
+
+```JavaScript
+const hours = strftime('%H');
+const minutes = strftime('%M');
+
+notify(`The time is ${hours} hours and ${minutes} minutes`);
+```
+
+Read [Time Formatting](https://github.com/flarom/cohesion/wiki/Time-Formatting) to learn more about the `strftime` syntax.
