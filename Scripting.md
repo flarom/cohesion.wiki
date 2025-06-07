@@ -200,6 +200,7 @@ const minutes = strftime('%M');
 notify(`The time is ${hours} hours and ${minutes} minutes`);
 ```
 
+Shortened:
 ```JavaScript
 notify(strftime('The time is %H hours and %M minutes'));
 ```
