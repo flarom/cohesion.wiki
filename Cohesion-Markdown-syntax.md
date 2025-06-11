@@ -1,14 +1,16 @@
 ## Styling text
 Styling text is made by wrapping text with symbols like `*`, `_`, `~`, `` `,
 
-| Style             | Syntax                       | Keyboard shortcut |
-| ----------------- | ---------------------------- | ----------------- |
-| **Bold**          | `**Bold**`                   | `Ctrl+B`          |
-| *Italic*          | `*Italic*`                   | `Ctrl+I`          |
-| __Underline__     | `__Underline__`              | *none*            |
-| ~~Strikethrough~~ | `~~Strikethrough~~`          | *none*            |
-| `Pre formatted`   | <code>`Pre formatted`</code> | *none*            |
-| ==Highlighted==   | `==Highlighted==`            | *none*            |
+| Style                    | Syntax                       | Keyboard shortcut |
+| ------------------------ | ---------------------------- | ----------------- |
+| **Bold**                 | `**Bold**`                   | `Ctrl+B`          |
+| *Italic*                 | `*Italic*`                   | `Ctrl+I`          |
+| __Underline__            | `__Underline__`              | *none*            |
+| ~~Strikethrough~~        | `~~Strikethrough~~`          | *none*            |
+| `Pre formatted`          | `` `Pre formatted` ``        | *none*            |
+| <mark>Highlighted</mark> | `==Highlighted==`            | *none*            |
+| <sub>Subscript</sub>     | `~Subscript~`                | *none*            |
+| <sup>Superscript</sup>   | `^Superscript^`              | *none*            |
 
 ## Headings
 Headings are created using the `#` symbol at the start of the line. The amount of `#` represents the level of the header.
