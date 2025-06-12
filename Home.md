@@ -26,12 +26,11 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Heading</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 # H1
 ## H2
 ### H3
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <h1>H1</h1>
@@ -87,12 +86,11 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Ordered List</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 1. First item
 2. Second item
 3. Third item
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <ol>
@@ -106,12 +104,11 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Unordened List</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 - First item
 - Second item
 - Third item
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <ul>
@@ -125,12 +122,11 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Task List</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 - [x] Write the press release
 - [ ] Update the website
 - [ ] Contact the media 
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <ul>
@@ -166,13 +162,12 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Table</td>
                 <td>
                     <pre>    
-                        <code>
+<code>
 | Syntax    | Description |
 | --------- | ----------- |
 | Header    | Title       |
 | Paragraph | Text        | 
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <table>
@@ -199,7 +194,7 @@ Learn how to create scripts and automation inside of Cohesion documents
                 <td>Fenced Code Block</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 ```
 {
     "firstName": "John",
@@ -207,30 +202,27 @@ Learn how to create scripts and automation inside of Cohesion documents
     "age": 25
 }
 ``` 
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td>
                     <pre>
-                        <code>
+<code>
 {
     "firstName": "John",
     "lastName": "Smith",
     "age": 25
 }
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
             </tr>
             <tr>
                 <td>Definition List</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 term
 : definition
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td><dl><dt>term</dt><dd>definition</dd></dl></td>
             </tr>
@@ -238,11 +230,10 @@ term
                 <td>Abbreviation</td>
                 <td>
                     <pre>
-                        <code>
+<code>
 *[HTML]: Hypertext Markup Language
 HTML
-                        </code>
-                    </pre>
+</code></pre>
                 </td>
                 <td><abbr title="Hypertext Markup Language">HTML</abbr></td>
             </tr>
