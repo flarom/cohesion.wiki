@@ -242,6 +242,16 @@ HTML
                 <td><code>:woozy_face:</code></td>
                 <td>🥴</td>
             </tr>
+            <tr>
+                <td>Fine Print</td>
+                <td><code>-# Tiny title</code></td>
+                <td><small>Tiny title</small></td>
+            </tr>
+            <tr>
+                <td>Comments</td>
+                <td><code>&lt;!-- Comment --&gt;</code></td>
+                <td><!-- Comment --></td>
+            </tr>
         </tbody>
     </table>
 
