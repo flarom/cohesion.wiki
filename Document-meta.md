@@ -13,8 +13,6 @@ tags: example, tag
 description: A short description about this document
 color: pink
 banner: cohesion/banners/1.png
-***
-editor: Cohesion
 »»»
 ```
 
@@ -94,6 +92,3 @@ banner: https://placewaifu.com/image/1920
 | `cohesion/banners/4.png` | ![Banner 4](https://flarom.github.io/cohesion/cohesion/banners/4.png) | Flarom   |
 | `cohesion/banners/5.png` | ![Banner 5](https://flarom.github.io/cohesion/cohesion/banners/5.png) | Flarom   |
 | `cohesion/banners/6.png` | ![Banner 6](https://flarom.github.io/cohesion/cohesion/banners/6.png) | Flarom   |
-
-### Editor
-The `editor` attribute is used to declare what editor was used to create this document.
