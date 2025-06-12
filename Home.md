@@ -3,7 +3,7 @@
 Cohesion is a free and open source Markdown text editor inspired by [Apostrophe](https://apps.gnome.org/en/Apostrophe/).
 
 ## Tutorial pages
-- [Cohesion Markdown syntax](https://github.com/flarom/cohesion/wiki/Cohesion-Markdown-syntax)  
+- [Basic Markdown syntax](https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax)  
 Learn the basic syntax of markdown and the Cohesion flavored markdown
 
 - [Document meta](https://github.com/flarom/cohesion/wiki/Document-meta)  
