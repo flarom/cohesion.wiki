@@ -25,11 +25,13 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Heading</td>
                 <td>
-                    <code>
-                        # H1<br>
-                        ## H2<br>
-                        ### H3
-                    </code>
+                    <pre>
+                        <code>
+# H1
+## H2
+### H3
+                        </code>
+                    </pre>
                 </td>
                 <td>
                     <h1>H1</h1>
@@ -84,11 +86,13 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Ordered List</td>
                 <td>
-                    <code>
-                        1. First item<br>
-                        2. Second item<br>
-                        3. Third item
-                    </code>
+                    <pre>
+                        <code>
+1. First item
+2. Second item
+3. Third item
+                        </code>
+                    </pre>
                 </td>
                 <td>
                     <ol>
@@ -101,11 +105,13 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Unordened List</td>
                 <td>
-                    <code>
-                        - First item<br>
-                        - Second item<br>
-                        - Third item
-                    </code>
+                    <pre>
+                        <code>
+- First item
+- Second item
+- Third item
+                        </code>
+                    </pre>
                 </td>
                 <td>
                     <ul>
@@ -118,11 +124,13 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Task List</td>
                 <td>
-                    <code>
-                        - [x] Write the press release<br>
-                        - [ ] Update the website<br>
-                        - [ ] Contact the media 
-                    </code>
+                    <pre>
+                        <code>
+- [x] Write the press release
+- [ ] Update the website
+- [ ] Contact the media 
+                        </code>
+                    </pre>
                 </td>
                 <td>
                     <ul>
@@ -157,12 +165,14 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Table</td>
                 <td>
-                    <code>
-                        | Syntax    | Description |<br>
-                        | --------- | ----------- |<br>
-                        | Header    | Title       |<br>
-                        | Paragraph | Text        | 
-                    </code>
+                    <pre>    
+                        <code>
+| Syntax    | Description |
+| --------- | ----------- |
+| Header    | Title       |
+| Paragraph | Text        | 
+                        </code>
+                    </pre>
                 </td>
                 <td>
                     <table>
@@ -188,34 +198,52 @@ Learn how to create scripts and automation inside of Cohesion documents
             <tr>
                 <td>Fenced Code Block</td>
                 <td>
-                    <code>
-                        ```<br>
-                        {<br>
-                            "firstName": "John",<br>
-                            "lastName": "Smith",<br>
-                            "age": 25<br>
-                        }<br>
-                        ``` 
-                    </code>
+                    <pre>
+                        <code>
+```
+{
+    "firstName": "John",
+    "lastName": "Smith",
+    "age": 25
+}
+``` 
+                        </code>
+                    </pre>
                 </td>
                 <td>
-                    <code>
-                        {<br>
-                            "firstName": "John",<br>
-                            "lastName": "Smith",<br>
-                            "age": 25<br>
-                        }
-                    </code>
+                    <pre>
+                        <code>
+{
+    "firstName": "John",
+    "lastName": "Smith",
+    "age": 25
+}
+                        </code>
+                    </pre>
                 </td>
             </tr>
             <tr>
                 <td>Definition List</td>
-                <td><code>term<br>: definition </code></td>
+                <td>
+                    <pre>
+                        <code>
+term
+: definition
+                        </code>
+                    </pre>
+                </td>
                 <td><dl><dt>term</dt><dd>definition</dd></dl></td>
             </tr>
             <tr>
                 <td>Abbreviation</td>
-                <td><code>*[HTML]: Hypertext Markup Language<br>HTML</code></td>
+                <td>
+                    <pre>
+                        <code>
+*[HTML]: Hypertext Markup Language
+HTML
+                        </code>
+                    </pre>
+                </td>
                 <td><abbr title="Hypertext Markup Language">HTML</abbr></td>
             </tr>
             <tr>
