@@ -1,7 +1,5 @@
 ![cohesion wiki banner](https://github.com/flarom/cohesion/blob/main/cohesion/wiki/wikibanner.png)
 
-Cohesion is a free and open source Markdown text editor inspired by [Apostrophe](https://apps.gnome.org/en/Apostrophe/).
-
 ## Tutorial pages
 - [Basic Markdown syntax](https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax)  
 Learn the basic syntax of markdown and the Cohesion flavored markdown
