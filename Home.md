@@ -4,7 +4,7 @@
 <br>
 <br>
 
-> ## Cohesion *noun*
+> ## Cohesion <sub>*noun*</sub>
 > *The congenital union of parts of the same kind.*
 
 <br>
