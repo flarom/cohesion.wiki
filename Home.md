@@ -1,5 +1,8 @@
 ![cohesion wiki banner](https://github.com/flarom/cohesion/blob/main/cohesion/wiki/wikibanner.png)
 
+> ## Cohesion *noun*
+> *The congenital union of parts of the same kind.*
+
 ## Tutorial pages
 - [Basic Markdown syntax](https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax)  
 Learn the basic syntax of markdown and the Cohesion flavored markdown
