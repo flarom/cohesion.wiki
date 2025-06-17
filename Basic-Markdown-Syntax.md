@@ -502,10 +502,36 @@ The rendered output looks like this:
 To add an image, add an exclamation mark (`!`), followed by alt text in brackets, and the path or URL to the image asset in parentheses. You can optionally add a title in quotation marks after the path or URL.
 
 ```Markdown
-![San Juan Mountains](https://www.markdownguide.org/assets/images/san-juan-mountains.jpg "The San Juan Mountains are beautiful!")
+![Random waifu](https://placewaifu.com/image/1920/1080 "This is a random image!")
 ```
 
 The rendered output looks like this:
 
 ![Random waifu](https://placewaifu.com/image/1920/1080 "This is a random image!")
 
+## HTML
+You can use HTML tags over your Markdown document. This is helpful if you prefer certain HTML tags to Markdown syntax. For example, some people find it easier to use HTML tags for images. Using HTML is also helpful when you need to change the attributes of an element, like specifying the color of text or changing the width of an image.
+
+To use HTML, place the tags in the text of your Markdown-formatted file.
+
+```Markdown
+This **word** is bold. This <em>word</em> is italic.
+```
+
+The rendered output looks like this:
+
+This **word** is bold. This <em>word</em> is italic.
+
+Note that markdown elements are disabled inside of block-level HTML tags. For example `<div>**This will not render bold**</div>`. This is intended behaviour.
+
+To remediate this effect, you can set `markdown="1"` as a propertie in your block.
+
+```Markdown
+<div markdown="1">
+	**This is Markdown's bold text**
+</div>
+```
+
+The rendered output looks like this:
+
+**This is Markdown's bold text**
