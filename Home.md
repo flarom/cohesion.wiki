@@ -15,6 +15,9 @@
 - [Basic Markdown syntax](https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax)  
 Learn the basic syntax of markdown and the Cohesion flavored markdown
 
+- [Extended Markdown syntax](https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax)  
+Learn more advanced markdown applications
+
 - [Document meta](https://github.com/flarom/cohesion/wiki/Document-meta)  
 Learn how to use metadata on your documents to better organize your files
 
