@@ -1,4 +1,4 @@
-Quoted from the [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
+ Quoted from the [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
 
 ## Headings
 To create a heading, add number signs (`#`) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three (`<h3>`), use three number signs (e.g., `### My Header`).
@@ -507,5 +507,5 @@ To add an image, add an exclamation mark (`!`), followed by alt text in brackets
 
 The rendered output looks like this:
 
-![San Juan Mountains](https://www.markdownguide.org/assets/images/san-juan-mountains.jpg "The San Juan Mountains are beautiful!")
+![Random waifu](https://placewaifu.com/image/1920/1080 "This is a random image!")
 
