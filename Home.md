@@ -4,10 +4,8 @@
 <br>
 <br>
 
-<!--
 > ## Cohesion <sub>*noun*</sub>
-> *The congenital union of parts of the same kind.*
--->
+> *The state of elements sticking together to form a unified, meaningful whole.*
 
 <br>
 <br>
