@@ -178,3 +178,28 @@ You can highlight text. <mark>The result looks like this</mark>. To highlight wo
 I need to highlight these ==very important words==.
 ```
 
+The rendered output looks like this:
+
+I need to highlight these <mark>very important words</mark>.
+
+## Subscript
+To create a subscript, use one tilde symbol (`~`) before and after the characters.
+
+```Markdown
+H~2~O
+```
+
+The rendered output looks like this:
+
+H<sub>2</sub>O
+
+## Superscript
+To create a superscript, use one caret symbol (`^`) before and after the characters.
+
+```Markdown
+X^2^
+```
+
+The rendered output looks like this:
+
+X<sup>2</sup>
