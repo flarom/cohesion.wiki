@@ -263,6 +263,18 @@ HTML
                 <td><abbr title="Hypertext Markup Language">HTML</abbr></td>
             </tr>
             <tr>
+                <td>Ruby Text</td>
+                <td>
+                    <pre>
+<code>
+[漢字]^(kan ji)
+</code></pre>
+                </td>
+                <td>
+                    <ruby> 漢<rp>（</rp><rt>kan</rt><rp>）</rp> 字<rp>（</rp><rt>ji</rt><rp>）</rp> </ruby>
+                </td>
+            </tr>
+            <tr>
                 <td>Emoji</td>
                 <td><code>:woozy_face:</code></td>
                 <td>🥴</td>
