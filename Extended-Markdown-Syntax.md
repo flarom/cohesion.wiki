@@ -203,3 +203,15 @@ X^2^
 The rendered output looks like this:
 
 X<sup>2</sup>
+
+## Ruby Text
+Ruby text is a way to display small pronunciation guides (typically for East Asian characters like Japanese kanji or Chinese hanzi). These are shown above or alongside characters to help with reading. In Markdown, you can use ruby syntax like this:
+
+```Markdown
+[漢字]^(kan ji)
+```
+
+The rendered output looks like this:
+
+<ruby> 漢<rp>（</rp><rt>kan</rt><rp>）</rp> 字<rp>（</rp><rt>ji</rt><rp>）</rp> </ruby>
+
