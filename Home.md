@@ -2,12 +2,10 @@
 
 <br>
 <br>
-<br>
 
 > ## Cohesion <sub>*noun*</sub>
 > *The state of elements sticking together to form a unified, meaningful whole.*
 
-<br>
 <br>
 <br>
 
