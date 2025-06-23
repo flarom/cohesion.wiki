@@ -95,6 +95,20 @@ The rendered output looks like this:
 
 If your codeblock is declared as `JavaScript` or `JS` you can also use it to run [scripts](https://github.com/flarom/cohesion/wiki/Scripting).
 
+## Expandable Sections (Details)
+You can create expandable sections in your document to hide extra details unless the reader chooses to view them. This is useful for optional information, spoilers, or additional examples.
+
+To create an expandable section, use the following syntax:
+```Markdown
+:::details[Your title here]
+Your hidden content goes here.
+:::
+```
+
+The rendered output looks like this:
+
+<details><summary><span>Your title here</span></summary><div class="content"><p>Your hidden content goes here.</p></div> </details>
+
 ## Definition Lists
 To create a definition list, type the term on the first line. On the next line, type a colon followed by a space and the definition.
 
