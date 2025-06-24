@@ -9,7 +9,7 @@
 <br>
 <br>
 
-## 📚 Tutorial pages
+## Tutorial pages
 - [**Basic Markdown syntax**](https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax)  
 Learn the basic syntax of markdown and the Cohesion flavored markdown
 
@@ -22,7 +22,7 @@ Learn how to use metadata on your documents to better organize your files
 - [**Scripting**](https://github.com/flarom/cohesion/wiki/Scripting)  
 Learn how to create scripts and automation inside of Cohesion documents
 
-## 📅 Markdown Cheat Sheet
+## Markdown Cheat Sheet
 <table>
         <thead>
             <tr>
@@ -307,7 +307,7 @@ HTML
         </tbody>
     </table>
 
-## 🌐 Used libraries and graphics
+## Used libraries and graphics
 | **Libraries**                                                                                      |                    |
 | :------------------------------------------------------------------------------------------------- | ------------------ |
 | [CodeMirror](https://codemirror.net/)                                                              | Text editor field  |
