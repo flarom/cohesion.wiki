@@ -239,6 +239,23 @@ Learn how to create scripts and automation inside of Cohesion documents
                 </td>
             </tr>
             <tr>
+            	<td>Details</td>
+                <td>
+                	<pre>
+<code>
+:::details[Your title here]
+Your hidden content goes here.
+:::
+</code></pre> 
+                </td>
+                <td>
+                	<details>
+                    	<summary>Your title here</summary>
+                        <p>Your hidden content goes here.</p>
+                    </details>
+                </td>
+            </tr>
+            <tr>
                 <td>Definition List</td>
                 <td>
                     <pre>
