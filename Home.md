@@ -22,6 +22,9 @@ Learn how to use metadata on your documents to better organize your files
 - [**Scripting**](https://github.com/flarom/cohesion/wiki/Scripting)  
 Learn how to create scripts and automation inside of Cohesion documents
 
+- [**Commands**](https://github.com/flarom/cohesion/wiki/Commands  
+Learn how to use commands to speed up your writing
+
 ## Markdown Cheat Sheet
 <table>
         <thead>
