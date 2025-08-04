@@ -246,9 +246,8 @@ Learn how to use commands to speed up your writing
                 <td>
                 	<pre>
 <code>
-:::details[Your title here]
-Your hidden content goes here.
-:::
+> [!DETAILS:Your title here]
+> Your hidden content goes here.
 </code></pre> 
                 </td>
                 <td>
