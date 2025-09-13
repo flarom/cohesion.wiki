@@ -1,1 +1,1 @@
-[#top](Scroll back to the top)
+[Scroll back to the top](#top)
