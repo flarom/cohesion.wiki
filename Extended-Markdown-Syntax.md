@@ -95,19 +95,103 @@ The rendered output looks like this:
 
 If your codeblock is declared as `JavaScript` or `JS` you can also use it to run [scripts](https://github.com/flarom/cohesion/wiki/Scripting).
 
+## Admonition
+You can create admonitions for `Note`, `Tip`, `Important`, `Warning` and `Caution` blocks. These admonition names are herded from the GitHub Flavored Markdown. For example:
+
+```Markdown
+> [!Note]
+> This is an example.
+
+> [!Tip]
+> This is an example.
+
+> [!Important]
+> This is an example.
+
+> [!Warning]
+> This is an example.
+
+> [!Caution]
+> This is an example.
+```
+
+The rendered output looks like this:
+
+> [!Note]
+> This is an example.
+
+> [!Tip]
+> This is an example.
+
+> [!Important]
+> This is an example.
+
+> [!Warning]
+> This is an example.
+
+> [!Caution]
+> This is an example.
+
 ## Expandable Sections (Details)
 You can create expandable sections in your document to hide extra details unless the reader chooses to view them. This is useful for optional information, spoilers, or additional examples.
 
 To create an expandable section, use the following syntax:
 ```Markdown
-:::details[Your title here]
-Your hidden content goes here.
-:::
+> [!DETAILS:Your title here]
+> Your hidden content goes here.
 ```
 
 The rendered output looks like this:
 
 <details><summary><span>Your title here</span></summary><div class="content"><p>Your hidden content goes here.</p></div> </details>
+
+## CSV Tables
+You can render CSV tables as HTML tables by using a `[!CSV]` block.
+
+```Markdown
+> [!CSV]
+> 1 1, 1 2, 1 3
+> 2 1, 2 2, 2 3
+> 3 1, 3 2, 3 3
+```
+
+The rendered output looks like this:
+
+<table>
+<tr><td>1 1</td><td>1 2</td><td>1 3</td></tr>
+<tr><td>2 1</td><td>2 2</td><td>2 3</td></tr>
+<tr><td>3 1</td><td>3 2</td><td>3 3</td></tr>
+</table>
+
+Placing `>` at the start of the line is optional, the following example will render the same output.
+
+```Markdown
+> [!CSV]
+1 1, 1 2, 1 3
+2 1, 2 2, 2 3
+3 1, 3 2, 3 3
+```
+
+A comma (`,`) is used as the default separator, the used separator can be modified, just like in this example which uses a pipe (`|`)
+
+```Markdown
+> [!CSV:|]
+> 1 1 | 1 2 | 1 3
+> 2 1 | 2 2 | 2 3
+> 3 1 | 3 2 | 3 3
+```
+
+The rendered output will be the same.
+
+## Embeds (iframe)
+You can embed web content, such as websites, YouTube videos or social media posts, in your document.
+
+To create an embed, use `[!EMBED]` block:
+
+```markdown
+> [!EMBED]
+> https://www.youtube.com/embed/p_wcC1l1cLk
+```
 
 ## Definition Lists
 To create a definition list, type the term on the first line. On the next line, type a colon followed by a space and the definition.
