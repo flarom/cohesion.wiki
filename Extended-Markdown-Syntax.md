@@ -190,7 +190,7 @@ To create an embed, use `[!EMBED]` block:
 
 ```markdown
 > [!EMBED]
-> https://www.youtube.com/embed/p_wcC1l1cLk
+> https://www.youtube.com/embed/8GW6sLrK40k
 ```
 
 ## Definition Lists
