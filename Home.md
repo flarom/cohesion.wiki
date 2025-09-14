@@ -57,32 +57,32 @@ Learn how to use commands to speed up your writing
                 <td><strong>Bold Text</strong></td>
             </tr>
             <tr>
-                <td>Italic</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#italic">Italic</a></td>
                 <td><code>*italicized text*</code></td>
                 <td><em>italicized text</em></td>
             </tr>
             <tr>
-                <td>Strikethrough</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#strikethrough">Strikethrough</a></td>
                 <td><code>~~Strikethrough text~~</code></td>
                 <td><del>Strikethrough text</del></td>
             </tr>
             <tr>
-                <td>Underlined</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#underline">Underlined</a></td>
                 <td><code>__Underlined text__</code></td>
                 <td><ins>Underlined text</ins></td>
             </tr>
             <tr>
-                <td>Highlight</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#highlight">Highlight</a></td>
                 <td><code>==Highlighted text==</code></td>
                 <td><mark>Highlighted text</mark></td>
             </tr>
             <tr>
-                <td>Subscript</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#subscript">Subscript</a></td>
                 <td><code>H~2~O</code></td>
                 <td>H<sub>2</sub>O</td>
             </tr>
             <tr>
-                <td>Superscript</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#superscript">Superscript</a></td>
                 <td><code>X^2^</code></td>
                 <td>X<sup>2</sup></td>
             </tr>
