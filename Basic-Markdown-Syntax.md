@@ -462,7 +462,7 @@ The rendered output looks like this:
     </html>
     
 > [!NOTE]
-> To create code blocks without indenting lines, use [fenced code blocks](). 
+> To create code blocks without indenting lines, use [fenced code blocks](https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#fenced-code-blocks). 
 
 <br>
 <br>
