@@ -15,10 +15,29 @@ To create a heading, add number signs (`#`) in front of a word or phrase. The nu
 ### Alternate Syntax
 Alternatively, on the line below the text, add any number of `==` characters for heading level 1 or `--` characters for heading level 2.
 
-| Markdown                               | HTML                       | Rendered Output          |
-| -------------------------------------- | -------------------------- | ------------------------ |
-| `Heading level 1`<br>`===============` | `<h1>Heading level 1</h1>` | <h1>Heading level 1</h1> |
-| `Heading level 2`<br>`===============` | `<h2>Heading level 2</h2>` | <h2>Heading level 2</h2> |
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th>HTML</th>
+<th>Rendered Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><pre><code>Heading level 1
+===============</code></pre></td>
+<td><pre><code>&lt;h1&gt;Heading level 1&lt;/h1&gt;</code></pre></td>
+<td><h1>Heading level 1</h1></td>
+</tr>
+<tr>
+<td><pre><code>Heading level 2
+===============</code></pre></td>
+<td><pre><code>&lt;h2&gt;Heading level 2&lt;/h2&gt;</code></pre></td>
+<td><h2>Heading level 2</h2></td>
+</tr>
+</tbody>
+</table>
 
 ## Paragraphs
 To create paragraphs, use a blank line to separate one or more lines of text.
