@@ -52,7 +52,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Bold</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#bold">Bold</a></td>
                 <td><code>**Bold Text**</code></td>
                 <td><strong>Bold Text</strong></td>
             </tr>
