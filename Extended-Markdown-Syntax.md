@@ -47,6 +47,9 @@ The rendered output looks like this:
 | Header    |    Title    | Here's this |
 | Paragraph |    Text     |    And more |
 
+<br>
+<br>
+
 ## Fenced Code Blocks
 The basic Markdown syntax allows you to create [code blocks](https://github.com/flarom/cohesion/wiki/Scripting) by indenting lines by four spaces or one tab. If you find that inconvenient, try using fenced code blocks. Depending on your Markdown processor or editor, you’ll use three backticks (`` ``` ``) or three tildes (`~~~`) on the lines before and after the code block. The best part? You don’t have to indent any lines!
 
@@ -95,6 +98,9 @@ The rendered output looks like this:
 
 If your codeblock is declared as `JavaScript` or `JS` you can also use it to run [scripts](https://github.com/flarom/cohesion/wiki/Scripting).
 
+<br>
+<br>
+
 ## Expandable Sections (Details)
 You can create expandable sections in your document to hide extra details unless the reader chooses to view them. This is useful for optional information, spoilers, or additional examples.
 
@@ -107,6 +113,9 @@ To create an expandable section, use the following syntax:
 The rendered output looks like this:
 
 <details><summary><span>Your title here</span></summary><div class="content"><p>Your hidden content goes here.</p></div> </details>
+
+<br>
+<br>
 
 ## CSV Tables
 You can render CSV tables as HTML tables by using a `[!CSV]` block.
@@ -146,7 +155,10 @@ A comma (`,`) is used as the default separator, the used separator can be modifi
 
 The rendered output will be the same.
 
-## Embeds (iframe)
+<br>
+<br>
+
+## Embed (iframe)
 You can embed web content, such as websites, YouTube videos or social media posts, in your document.
 
 To create an embed, use `[!EMBED]` block:
@@ -178,6 +190,9 @@ The rendered output looks like this:
   <dd>This is another definition of the second term.</dd>
 </dl>
 
+<br>
+<br>
+
 ## Abbreviation
 To declare a abbreviation, type an asterisk (`*`) at the start of the line, followed by the abbreviation between brackets, a colon (`:`) and then the abbreviation meaning.
 
@@ -191,6 +206,9 @@ The rendered output looks like this:
 
 <abbr title="Hyper Text Markup Language">HTML</abbr>
 
+<br>
+<br>
+
 ## Strikethrough
 You can strikethrough words by putting a horizontal line through the center of them. The result ~~looks like this~~. This feature allows you to indicate that certain words are a mistake not meant for inclusion in the document. To strikethrough words, use two tilde symbols (`~~`) before and after the words.
 
@@ -201,6 +219,9 @@ You can strikethrough words by putting a horizontal line through the center of t
 The rendered output looks like this:
 
 ~~The world is flat.~~ We now know that the world is round.
+
+<br>
+<br>
 
 ## Task Lists
 Task lists allow you to create a list of items with checkboxes. To create a task list, add dashes (`-`) and brackets with a space (`[ ]`) in front of task list items. To select a checkbox, add an `x` in between the brackets (`[x]`).
@@ -217,6 +238,9 @@ The rendered output looks like this:
 - [ ] Update the website
 - [ ] Contact the media
 
+<br>
+<br>
+
 ## Emoji
 Emojis can be inserted via shortcodes in the editor. These begin and end with a colon and include the name of an emoji.
 
@@ -232,6 +256,9 @@ Gone camping! :tent: Be back soon.
 
 That is so funny! :joy:
 
+<br>
+<br>
+
 ## Highlight
 You can highlight text. <mark>The result looks like this</mark>. To highlight words, use two equal signs (`==`) before and after the words.
 
@@ -242,6 +269,9 @@ I need to highlight these ==very important words==.
 The rendered output looks like this:
 
 I need to highlight these <mark>very important words</mark>.
+
+<br>
+<br>
 
 ## Subscript
 To create a subscript, use one tilde symbol (`~`) before and after the characters.
@@ -254,6 +284,9 @@ The rendered output looks like this:
 
 H<sub>2</sub>O
 
+<br>
+<br>
+
 ## Superscript
 To create a superscript, use one caret symbol (`^`) before and after the characters.
 
@@ -264,6 +297,9 @@ X^2^
 The rendered output looks like this:
 
 X<sup>2</sup>
+
+<br>
+<br>
 
 ## Ruby Text
 Ruby text is a way to display small pronunciation guides (typically for East Asian characters like Japanese kanji or Chinese hanzi). These are shown above or alongside characters to help with reading. In Markdown, you can use ruby syntax like this:
