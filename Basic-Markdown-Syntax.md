@@ -42,9 +42,26 @@ Alternatively, on the line below the text, add any number of `==` characters for
 ## Paragraphs
 To create paragraphs, use a blank line to separate one or more lines of text.
 
-| Markdown | HTML | Rendered Output |
-|----------|------|-----------------|
-| `I really like using Markdown.`<br><br>`I think I'll use it to format all of my documents from now on.` | `<p>I really like using Markdown.</p>`<br><br>`<p>I think I'll use it to format all of my documents from now on.</p>`|<p>I really like using Markdown.</p><p>I think I'll use it to format all of my documents from now on.</p>|
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th>HTML</th>
+<th>Rendered Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><pre><code>I really like using Markdown.
+
+I think I'll use it to format all of my documents from now on.</code></pre></td>
+<td><pre><code>&lt;p&gt;I really like using Markdown.&lt;/p&gt;
+
+&lt;p&gt;I think I'll use it to format all of my documents from now on.&lt;/p&gt;</code></pre></td>
+<td><p>I really like using Markdown.</p><p>I think I'll use it to format all of my documents from now on.</p></td>
+</tr>
+</tbody>
+</table>
 
 ## Line Breaks
 To create a line break or new line (`<br>`), end a line with two or more spaces, and then type return.
