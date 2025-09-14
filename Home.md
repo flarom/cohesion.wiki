@@ -36,7 +36,7 @@ Learn how to use commands to speed up your writing
         </thead>
         <tbody>
             <tr>
-                <td>Heading</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#headings">Heading</a></td>
                 <td>
                     <pre>
 <code>
