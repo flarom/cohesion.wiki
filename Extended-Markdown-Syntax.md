@@ -95,43 +95,6 @@ The rendered output looks like this:
 
 If your codeblock is declared as `JavaScript` or `JS` you can also use it to run [scripts](https://github.com/flarom/cohesion/wiki/Scripting).
 
-## Admonition
-You can create admonitions for `Note`, `Tip`, `Important`, `Warning` and `Caution` blocks. These admonition names are herded from the GitHub Flavored Markdown. For example:
-
-```Markdown
-> [!Note]
-> This is an example.
-
-> [!Tip]
-> This is an example.
-
-> [!Important]
-> This is an example.
-
-> [!Warning]
-> This is an example.
-
-> [!Caution]
-> This is an example.
-```
-
-The rendered output looks like this:
-
-> [!Note]
-> This is an example.
-
-> [!Tip]
-> This is an example.
-
-> [!Important]
-> This is an example.
-
-> [!Warning]
-> This is an example.
-
-> [!Caution]
-> This is an example.
-
 ## Expandable Sections (Details)
 You can create expandable sections in your document to hide extra details unless the reader chooses to view them. This is useful for optional information, spoilers, or additional examples.
 
