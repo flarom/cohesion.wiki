@@ -526,7 +526,7 @@ The rendered output looks like this:
 <br>
 <br>
 
-## Images
+## Images/Multimidea
 To add an image, add an exclamation mark (`!`), followed by alt text in brackets, and the path or URL to the image asset in parentheses. You can optionally add a title in quotation marks after the path or URL.
 
 ```Markdown
@@ -536,6 +536,10 @@ To add an image, add an exclamation mark (`!`), followed by alt text in brackets
 The rendered output looks like this:
 
 ![Random waifu](https://placewaifu.com/image/1920/1080 "This is a random image!")
+
+Cohesion also supports audio and video files, using the same syntax.
+
+Files can be archived on the Resources page (`alt`+`p`), and linked via the `resources/` pseudo-folder. Assuming `image.png` was saved on the Resources page `![My image](resources/image.png)` will render the saved image.
 
 <br>
 <br>
