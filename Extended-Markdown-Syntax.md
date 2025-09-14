@@ -223,6 +223,20 @@ The rendered output looks like this:
 <br>
 <br>
 
+## Underline
+You can underline words by putting a horizontal line under them. The result <ins>looks like this</ins>. To Underline words, use two underline symbols (`__`) before and after the words.
+
+```Markdown
+Some of these words __will be underlined__.
+```
+
+The rendered output looks like this:
+
+Some of these words <ins>will be underlined</ins>.
+
+<br>
+<br>
+
 ## Task Lists
 Task lists allow you to create a list of items with checkboxes. To create a task list, add dashes (`-`) and brackets with a space (`[ ]`) in front of task list items. To select a checkbox, add an `x` in between the brackets (`[x]`).
 
