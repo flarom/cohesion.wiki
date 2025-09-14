@@ -496,9 +496,6 @@ The rendered output looks like this:
 
 My favorite search engine is [Ecosia](https://www.ecosia.org/).
 
-> [!NOTE]
-> To link to an element on the same page, see [linking to heading IDs](). To create a link that opens in a new tab or window, see the section on [link targets]().
-
 ### Adding Titles
 You can optionally add a title for a link. This will appear as a tooltip when the user hovers over the link. To add a title, enclose it in quotation marks after the URL.
 
