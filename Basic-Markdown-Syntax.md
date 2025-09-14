@@ -39,6 +39,9 @@ Alternatively, on the line below the text, add any number of `==` characters for
 </tbody>
 </table>
 
+<br>
+<br>
+
 ## Paragraphs
 To create paragraphs, use a blank line to separate one or more lines of text.
 
@@ -62,6 +65,9 @@ I think I'll use it to format all of my documents from now on.</code></pre></td>
 </tr>
 </tbody>
 </table>
+
+<br>
+<br>
 
 ## Line Breaks
 To create a line break or new line (`<br>`), end a line with two or more spaces, and then type return.
@@ -88,6 +94,9 @@ To italicize text, add one asterisk before and after a word or phrase. To italic
 | ------------------------------------ | --------------------------------------------- | ------------------------------------------- |
 | Italicized text is the *cat's meow*. | `Italicized text is the <em>cat's meow</em>.` | Italicized text is the <em>cat's meow</em>. |
 | `A*cat*meow`                         | `A<em>cat</em>meow`                           | A<em>cat</em>meow                           |
+
+<br>
+<br>
 
 ## Blockquotes
 To create a blockquote, add a `>` in front of a paragraph.
@@ -173,6 +182,9 @@ The rendered output looks like this:
 
 > [!TIP]
 > Remember to appreciate the little things in life.
+
+<br>
+<br>
 
 ## Lists
 You can organize items into ordered and unordered lists.
@@ -422,6 +434,9 @@ To create an unordered list, add dashes (`-`), asterisks (`*`), or plus signs (`
   </tbody>
 </table>
 
+<br>
+<br>
+
 ## Code
 To denote a word or phrase as code, enclose it in backticks (`` ` ``).
 
@@ -449,6 +464,9 @@ The rendered output looks like this:
 > [!NOTE]
 > To create code blocks without indenting lines, use [fenced code blocks](). 
 
+<br>
+<br>
+
 ## Horizontal Rules
 To create a horizontal rule, use three or more asterisks (`***`), dashes (`---`), or underscores (`___`) on a line by themselves.
 
@@ -463,6 +481,9 @@ _________________
 The rendered output of all three looks identical:
 
 ***
+
+<br>
+<br>
 
 ## Links
 To create a link, enclose the link text in brackets (e.g., `[Ecosia]`) and then follow it immediately with the URL in parentheses (e.g., `(https://www.ecosia.org/)`).
@@ -502,6 +523,9 @@ The rendered output looks like this:
 <https://example.com>  
 <fake@example.com>
 
+<br>
+<br>
+
 ## Images
 To add an image, add an exclamation mark (`!`), followed by alt text in brackets, and the path or URL to the image asset in parentheses. You can optionally add a title in quotation marks after the path or URL.
 
@@ -512,6 +536,9 @@ To add an image, add an exclamation mark (`!`), followed by alt text in brackets
 The rendered output looks like this:
 
 ![Random waifu](https://placewaifu.com/image/1920/1080 "This is a random image!")
+
+<br>
+<br>
 
 ## HTML
 You can use HTML tags over your Markdown document. This is helpful if you prefer certain HTML tags to Markdown syntax. For example, some people find it easier to use HTML tags for images. Using HTML is also helpful when you need to change the attributes of an element, like specifying the color of text or changing the width of an image.
