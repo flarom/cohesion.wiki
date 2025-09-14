@@ -87,7 +87,7 @@ Learn how to use commands to speed up your writing
                 <td>X<sup>2</sup></td>
             </tr>
             <tr>
-                <td>Blockquote</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#blockquotes">Blockquote</a></td>
                 <td><code>> blockquote</code></td>
                 <td>
                     <blockquote>
@@ -96,7 +96,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Admonition</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#admonitions">Admonition</a></td>
                 <td>
                     <pre>
 <code>
@@ -105,11 +105,11 @@ Learn how to use commands to speed up your writing
 </code></pre>
                 </td>
                 <td>
-                    <div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p>Do not push the big red button.</p></div>
+                    <div>Warning<p>Do not push the big red button.</p></div>
                 </td>
             </tr>
             <tr>
-                <td>Ordered List</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#ordered-lists">Ordered List</a></td>
                 <td>
                     <pre>
 <code>
@@ -127,7 +127,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Unordened List</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#unordered-lists">Unordened List</a></td>
                 <td>
                     <pre>
 <code>
@@ -145,7 +145,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Task List</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#task-lists">Task List</a></td>
                 <td>
                     <pre>
 <code>
@@ -163,29 +163,29 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Code</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#code">Code</a></td>
                 <td><code>`code`</code></td>
                 <td><code>code</code></td>
             </tr>
             <tr>
-                <td>Horizontal Rule</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#horizontal-rules">Horizontal Rule</a></td>
                 <td><code>***</code></td>
                 <td>
                     <hr>
                 </td>
             </tr>
             <tr>
-                <td>Link</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#links">Link</a></td>
                 <td><code>[title](https://www.example.com)</code></td>
                 <td><a href="https://www.example.com" target="_blank">title</a></td>
             </tr>
             <tr>
-                <td>Image/Multimidea</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#images">Image/Multimidea</a></td>
                 <td><code>![alt text](image.png)</code></td>
                 <td><img src="https://placewaifu.com/image/200" alt="alt text"></td>
             </tr>
             <tr>
-                <td>Table</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#tables">Table</a></td>
                 <td>
                     <pre>    
 <code>
@@ -217,7 +217,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Fenced Code Block</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#fenced-code-blocks">Fenced Code Block</a></td>
                 <td>
                     <pre>
 <code>
@@ -242,7 +242,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-            	<td>Details</td>
+            	<td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#expandable-sections-details">Details</a></td>
                 <td>
                 	<pre>
 <code>
@@ -258,7 +258,7 @@ Learn how to use commands to speed up your writing
                 </td>
             </tr>
             <tr>
-                <td>Definition List</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#definition-lists">Definition List</a></td>
                 <td>
                     <pre>
 <code>
@@ -269,7 +269,7 @@ term
                 <td><dl><dt>term</dt><dd>definition</dd></dl></td>
             </tr>
             <tr>
-                <td>Abbreviation</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#abbreviation">Abbreviation</a></td>
                 <td>
                     <pre>
 <code>
@@ -280,7 +280,7 @@ HTML
                 <td><abbr title="Hypertext Markup Language">HTML</abbr></td>
             </tr>
             <tr>
-                <td>Ruby Text</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#ruby-text">Ruby Text</a></td>
                 <td>
                     <pre>
 <code>
@@ -292,7 +292,7 @@ HTML
                 </td>
             </tr>
             <tr>
-                <td>Emoji</td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#emoji">Emoji</a></td>
                 <td><code>:woozy_face:</code></td>
                 <td>🥴</td>
             </tr>
