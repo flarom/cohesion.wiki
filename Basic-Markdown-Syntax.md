@@ -32,7 +32,7 @@ Alternatively, on the line below the text, add any number of `==` characters for
 </tr>
 <tr>
 <td><pre><code>Heading level 2
-===============</code></pre></td>
+---------------</code></pre></td>
 <td><pre><code>&lt;h2&gt;Heading level 2&lt;/h2&gt;</code></pre></td>
 <td><h2>Heading level 2</h2></td>
 </tr>
