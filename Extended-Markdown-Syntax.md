@@ -47,6 +47,18 @@ The rendered output looks like this:
 | Header    |    Title    | Here's this |
 | Paragraph |    Text     |    And more |
 
+### Checkboxes
+You can insert checkboxes on cells using `[ ]` for unchecked and `[x]` for checked boxes.
+
+```Markdown
+| Quest              | Status |
+|--------------------|--------|
+| Find the magic key | [x]    |
+| Defeat the dragon  | [ ]    |
+| Rescue the princess| [ ]    |
+| Collect 100 coins  | [x]    |
+```
+
 <br>
 <br>
 
