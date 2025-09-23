@@ -51,12 +51,11 @@ The rendered output looks like this:
 You can insert checkboxes on cells using `[ ]` for unchecked and `[x]` for checked boxes.
 
 ```Markdown
-| Quest              | Status |
-|--------------------|--------|
-| Find the magic key | [x]    |
-| Defeat the dragon  | [ ]    |
-| Rescue the princess| [ ]    |
-| Collect 100 coins  | [x]    |
+| Task                    | Status   |
+| ----------------------- | -------- |
+| Write the press release | [x]      |
+| Update the website      | [ ]      |
+| Contact the media       | [ ]      |
 ```
 
 <br>
