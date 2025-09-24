@@ -25,7 +25,7 @@ Learn how to create scripts and automation inside of Cohesion documents
 - [**Commands**](https://github.com/flarom/cohesion/wiki/Commands)  
 Learn how to use commands to speed up your writing
 
-- [**Charts and Graphs**]()  
+- [**Charts and Graphs**](Charts-and-Graphs)  
 Learn how to create vector based charts and graphs
 
 ## Markdown Cheat Sheet
