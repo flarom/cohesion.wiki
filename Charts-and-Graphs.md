@@ -32,4 +32,4 @@ The type of a graph can be declared after a colon:
 > data 3, 25
 ```
 
-If at least one line contains a `%` character after its value, all rendered values will contain a percentage character at the end.
+If at least one line contains a `%` character after its value, all rendered values will contain a percentage character in the end.
