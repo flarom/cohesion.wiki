@@ -85,13 +85,13 @@ Creates a new document (with confirmation from the user).
 **Syntax**
 
 ```js
-await file.new("Document content here");
+file.new("Document content here");
 ```
 
 **Example**
 
 ```js
-await file.new(`
+file.new(`
 # Title
 This is a paragraph
 `);
