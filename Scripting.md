@@ -1,208 +1,295 @@
-Cohesion allows the use of scripts to create automations inside of documents. Scripts can insert text into documents, create new documents, fetch data from APIs, edit the content of text blocks, and more.
+# Cohesion Script Documentation
 
-Script blocks are created simply by titling a codeblock as "JavaScript" or "JS", the rendered codeblock will have a little rocket icon that executes the script when clicked.
+Cohesion allows the use of **scripts** to create automations inside of documents. With scripts, you can insert text, create files, manipulate blocks, handle input fields, persist data in memory, fetch API data, and more.
+
+Script blocks are created by titling a codeblock as `JavaScript` or `JS`. The rendered codeblock will have a little **rocket icon 🚀** that executes the script when clicked.
 
 > [!NOTE]
-> The HTML `<script>` tag is disabled to prevent scripts from auto-running, the only way to execute a script is via a JavaScript codeblock.
+> The HTML `<script>` tag is disabled. The only way to run a script is by clicking the rocket icon of a JavaScript codeblock.
 
-***
+---
+- [UI Tools](#ui-tools)
+- [Document Functions](#document-functions)
+- [Memory Functions](#memory-functions)
+- [Block Functions](#block-functions)
+- [Field Functions](#field-functions)
+- [Network Functions](#network-functions)
+- [Date/Time Parsers](#datetime-parsers)
 
-## Functions
+---
 
-### Notify
+## UI Tools
 
-The `notify` function show a toast notification at the top of the screen.
+### `ui.notify`
+
+Shows a toast notification at the top of the screen.
 
 **Syntax**
 
-`notify(Message = "Any text string")`
-
-**Example**
-
-```JavaScript
-notify("Hello World!");
+```js
+ui.notify("Hello World!");
 ```
 
-### Insert Text
+---
 
-The `inserttext` function inserts text in the document.
+### `ui.modal.text`
+
+Shows a text input modal and returns the string the user entered.
 
 **Syntax**
 
-`inserttext(Text = "Any text string", Position = Insert_position)`
-
-- `Insert_position.CURSOR`: Will insert the text at the cursor position;
-- `Insert_position.DOCUMENT_END`: Will insert the text at the end of the document;
-- `Insert_position.DOCUMENT_START`: Will insert the text at the start of the document;
-- `Insert_position.DOCUMENT_START_SAFE`: Will insert the text at the start of the document, after the meta block;
-
-**Example**
-
-```JavaScript
-inserttext("Hello World!", Insert_position.DOCUMENT_START);
-// Will insert text at the first line of the document
-
-inserttext("Goodbye World!");
-// Will insert text at the last line of the document, since Insert_position.DOCUMENT_End is the default value.
+```js
+const name = await ui.modal.text("Enter your name:", "Default value");
+ui.notify("You wrote: " + name);
 ```
 
-### Create Document
-The `createdocument` function creates a new document.
+---
+
+## Document Functions
+
+### `insert`
+
+Inserts text in the document at a given position.
 
 **Syntax**
 
-`createdocument(Message = "Any text string")`
+```js
+insert(Text, Position);
+```
+
+Positions available:
+
+* `documentPosition.cursor` → at cursor position
+* `documentPosition.end` → at end of document (default)
+* `documentPosition.start` → at start of document
+* `documentPosition.start_safe` → at start, after the meta block
 
 **Example**
 
-```JavaScript
-createdocument("# This is a title\n\nthis is a paragraph");
-// using \n to create new lines
+```js
+insert("Hello World!", documentPosition.start);
+// Inserts text at the top
 
-createdocument(
-`
-# This is a title
+insert("Goodbye World!");
+// Inserts text at the bottom (default)
+```
 
-this is a paragraph
+---
+
+### `file.new`
+
+Creates a new document (with confirmation from the user).
+
+**Syntax**
+
+```js
+await file.new("Document content here");
+```
+
+**Example**
+
+```js
+await file.new(`
+# Title
+This is a paragraph
 `);
-// using `` allows creating a string with multiple lines
 ```
 
-> [!NOTE]
-> The Cohesion editor asks the user for permittion to create a document, and this permission can be denied.
+---
 
-### Set Block Content
-The `setblockcontent` function sets the text content of a given block as a new string.
+## Memory Functions
 
-**Syntax**
+The `memory` object allows you to save values that persist until cleared.
 
-`setblockcontent(ID = "Any text string", Value = "Any text string")`
+* `memory.set(key, value)` → stores a value
+* `memory.get(key, fallback)` → retrieves a value (or fallback if missing)
+* `memory.remove(key)` → deletes one value
+* `memory.clear()` → deletes all memory values
+* `memory.list()` → returns an object with all stored values
 
 **Example**
 
-We'll first need to create a Markdown block to set its text:
-```Markdown
-> [!Block title](block-id)
-> 
-> 
+```js
+memory.set("username", "Alice");
+ui.notify(memory.get("username")); // Alice
+
+memory.remove("username");
 ```
 
-Now we have a empty block called `block-id`, we can use the `setblockcontent` to modify this blocks content.
+---
 
-```JavaScript
-setblockcontent("block-id", "Hello World!");
+## Block Functions
+
+Blocks are Markdown structures like:
+
+```md
+> [!Note](block-id)
+> Example content
 ```
 
-### Add Block Content
-The `addblockcontent` function adds a string at the end of a given block.
+The `block` object lets you create and manipulate them.
 
-**Syntax**
+### `block.make`
 
-`addblockcontent(ID = "Any text string", Value = "Any text string")`
+Creates a new block with a type, id, and optional content.
+
+```js
+block.make("Note", "intro-block", "Hello World!");
+```
+
+---
+
+### `block.set`
+
+Replaces all content of a block.
+
+```js
+block.set("intro-block", "New content");
+```
+
+---
+
+### `block.add`
+
+Appends new lines at the end of a block.
+
+```js
+block.add("intro-block", "Added at the bottom");
+```
+
+---
+
+### `block.addStart`
+
+Adds new lines at the beginning of a block.
+
+```js
+block.addStart("intro-block", "Added at the top");
+```
+
+---
+
+### `block.getContent`
+
+Retrieves the block’s inner content.
+Modes: `"plain"`, `"plain-with-markers"`, `"raw"`
+
+```js
+const text = block.getContent("intro-block");
+ui.notify(text);
+```
+
+---
+
+### `block.get`
+
+Gets the entire block including header.
+
+```js
+const blockData = block.get("intro-block");
+```
+
+---
+
+### `block.rename`
+
+Renames the block’s type.
+
+```js
+block.rename("intro-block", "Warning");
+```
+
+---
+
+### `block.getName`
+
+Gets the block’s current type.
+
+```js
+const type = block.getName("intro-block");
+```
+
+---
+
+### `block.remove`
+
+Deletes the block.
+
+```js
+block.remove("intro-block");
+```
+
+---
+
+## Field Functions
+
+Fields are HTML inputs inside the document.
+
+### Create Fields
+
+```js
+field.make.textbox("name", "Alice", 50); /*id, value, max lenght*/
+field.make.slider("volume", 30, 0, 100); /*id, value, min, max*/
+field.make.spinner("count", 1, 0, 10); /*id, value, min, max*/
+field.make.date("birthdate"); /*id*/
+field.make.time("alarm"); /*id*/
+field.make.select("options", ["A", "B", "C"], "B"); /*id, options, default*/
+```
+
+---
+
+### Manage Field Values
+
+* `field.getValue(id)` → get the current value(s)
+* `field.setValue(id, value)` → update value(s)
+* `field.keepValue(id)` → keeps field values synced inside the document
 
 **Example**
 
-```JavaScript
-addblockcontent("block-id", "Hello World!")
+```js
+const volume = field.getValue("volume");
+ui.notify("Volume is " + volume);
+
+field.setValue("volume", 75);
 ```
 
-### Shift Block Content
-The `shiftblockcontent` function acts basically identical as the `addblockcontent` function, but the string content will be inserted at the start of the block.
+---
 
-### Rename Block
-The `renameblock` function updates the name of a given block.
+## Network Functions
+
+### `network.fetch`
+
+Fetches data from an API and runs a callback with the JSON response.
 
 **Syntax**
 
-`renameblock(ID = "Any text string", Name = "Any text string")`
+```js
+network.fetch(URL, Callback);
+```
 
 **Example**
 
-```JavaScript
-renameblock("block-id", "New name")
-```
-
-
-### Fetch Data
-The `fetchdata` function allows you to fetch data from a given URL and execute a callback with the parsed JSON data.
-
-**Syntax**
-
-`fetchdata(URL = "Any text string", Callback = Function)`
-
-- `URL`: The address of the API or resource you want to access.
-- `Callback`: A function that will be executed when the data is received, with the JSON data as a parameter.
-
-**Example**
-
-Let’s fetch data from the PokeAPI about a Pokémon and use `addblockcontent` to insert that information into a block called `pokemon-info`.
-
-```Markdown
-> [!Pokémon Info](pokemon-info)
-> 
-> 
-```
-
-Then use `fetchdata` to retrieve the data and `addblockcontent` to insert it into the block:
-
-```JavaScript
-fetchdata("https://pokeapi.co/api/v2/pokemon/pikachu", function(data) {
+```js
+network.fetch("https://pokeapi.co/api/v2/pokemon/pikachu", function(data) {
     const info = `
 Name: ${data.name}
 Height: ${data.height}
 Weight: ${data.weight}
 Type: ${data.types.map(t => t.type.name).join(", ")}
     `;
-    
-    addblockcontent("pokemon-info", info);
+    block.add("pokemon-info", info);
 });
 ```
 
-### Get Field Value
-The `getfieldvalue` function allows you to get the text from a `<input>` field.
+---
 
-**Syntax**
+## Date/Time Parsers
 
-`getfieldvalue(ID = "Any text string");`
+### `strftime`
 
-**Example**
+Formats the current date/time with [strftime syntax](https://github.com/flarom/cohesion/wiki/Time-Formatting).
 
-Let's first create a HTML field:
-
-```Markdown
-<input id="my-field">
+```js
+const now = strftime("The time is %H:%M");
+ui.notify(now);
 ```
-
-You can also declare that this field is a text field by using the `type="text"` attribute, but it's not necessary.
-
-Now that we have a text field, we can take this fields value by using the `getfieldvalue` function:
-
-```JavaScript
-const fieldText = getfieldvalue("my-field");
-notify(fieldText);
-```
-
-## Parsers
-
-### StrfTime
-The `strftime` parser converts an explicit date and time format string into the current date and time.
-
-**Syntax**
-
-`strftime(format = "Any strftime string");`
-
-**Examples**
-
-```JavaScript
-const hours = strftime('%H');
-const minutes = strftime('%M');
-
-notify(`The time is ${hours} hours and ${minutes} minutes`);
-```
-
-Shortened:
-```JavaScript
-notify(strftime('The time is %H hours and %M minutes'));
-```
-
-Read [Time Formatting](https://github.com/flarom/cohesion/wiki/Time-Formatting) to learn more about the `strftime` syntax.
