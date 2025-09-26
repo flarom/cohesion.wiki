@@ -136,7 +136,7 @@ The `block` object lets you create and manipulate them.
 Creates a new block with a type, id, and optional content.
 
 ```js
-block.make("Note", "intro-block", "Hello World!");
+block.make("Hello", "intro-block", "Hello World!");
 ```
 
 ---
