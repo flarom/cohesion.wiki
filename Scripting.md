@@ -1,5 +1,3 @@
-# Cohesion Script Documentation
-
 Cohesion allows the use of **scripts** to create automations inside of documents. With scripts, you can insert text, create files, manipulate blocks, handle input fields, persist data in memory, fetch API data, and more.
 
 Script blocks are created by titling a codeblock as `JavaScript` or `JS`. The rendered codeblock will have a little **rocket icon 🚀** that executes the script when clicked.
