@@ -37,8 +37,12 @@ Shows a text input modal and returns the string the user entered.
 **Syntax**
 
 ```js
-const name = await ui.modal.text("Enter your name:", "Default value");
-ui.notify("You wrote: " + name);
+async function promptName() {
+    const name = await ui.modal.text("Enter your name:", "Default value");
+    ui.notify("You wrote: " + name);
+}
+
+promptName();
 ```
 
 ---
