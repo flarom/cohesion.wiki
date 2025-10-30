@@ -183,7 +183,7 @@ Learn how to create vector based charts and graphs
                 <td><a href="https://www.example.com" target="_blank">title</a></td>
             </tr>
             <tr>
-                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#images">Image/Multimidea</a></td>
+                <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#imagesmultimidea">Image/Multimidea</a></td>
                 <td><code>![alt text](image.png)</code></td>
                 <td><img src="https://placewaifu.com/image/200" alt="alt text"></td>
             </tr>
