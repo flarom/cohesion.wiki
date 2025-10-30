@@ -536,7 +536,7 @@ The rendered output looks like this:
 
 Cohesion also supports audio and video files, using the same syntax.
 
-Files can be archived on the Resources page (`alt`+`p`), and linked via the `resources/` pseudo-folder. Assuming `image.png` was saved on the Resources page `![My image](resources/image.png)` will render the saved image.
+Files can be archived on the Resources page (`alt` `r`), and linked via the `resources/` pseudo-folder. Assuming `image.png` was saved on the Resources page `![My image](resources/image.png)` will render the saved image.
 
 <br>
 <br>
