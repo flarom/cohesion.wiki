@@ -283,6 +283,21 @@ HTML
                 <td><abbr title="Hypertext Markup Language">HTML</abbr></td>
             </tr>
             <tr>
+				<td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#footnotes">Footnote</a>
+                <td>
+                	<pre>
+<code>
+Some word or something that needs explaining[^1].
+ 
+[^1]: The explanation.
+</code></pre>
+                </td>
+                <td>
+                    <p>Some word or something that needs explaining<a id="fnref-1" href="#fn-1"><sup>[1]</sup></a>.</p>
+                    <p><a id="fn-1" href="#fnref-1"><sup>[1]</sup></a>: The explanation.</p>
+                </td>
+            </tr>
+            <tr>
                 <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#ruby-text">Ruby Text</a></td>
                 <td>
                     <pre>
