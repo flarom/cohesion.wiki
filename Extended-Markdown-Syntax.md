@@ -220,6 +220,18 @@ The rendered output looks like this:
 <br>
 <br>
 
+## Footnotes
+You can create footnotes for listing aditional information in a single place. Footnotes can be created anywhere in the document by starting a line with `[^no]: `, and link to this footnote with `[^no]`
+
+```Markdown
+Some word or something that needs explaining[^1].
+
+[^1]: The explanation.
+```
+
+<br>
+<br>
+
 ## Strikethrough
 You can strikethrough words by putting a horizontal line through the center of them. The result ~~looks like this~~. This feature allows you to indicate that certain words are a mistake not meant for inclusion in the document. To strikethrough words, use two tilde symbols (`~~`) before and after the words.
 
