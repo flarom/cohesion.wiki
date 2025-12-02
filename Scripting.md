@@ -1,7 +1,5 @@
 Cohesion allows the use of scripts to create automations. With scripts, you can insert text, create files, manipulate blocks, persist data in memory, fetch API data, and more.
 
-Script blocks are created by titling a codeblock as `JavaScript` or `JS`. The rendered codeblock will have run icon that executes the script when clicked.
-
 Macros are created via the Macro manager (`...` > `Macros`), and can be activated via slash-commands in the editor, by typing `/`, a selection of macros will be displayed.
 
 ---
