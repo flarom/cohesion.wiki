@@ -1,11 +1,11 @@
-Cohesion allows the use of **scripts** to create automations inside of documents. With scripts, you can insert text, create files, manipulate blocks, handle input fields, persist data in memory, fetch API data, and more.
+Cohesion allows the use of scripts to create automations. With scripts, you can insert text, create files, manipulate blocks, persist data in memory, fetch API data, and more.
 
 Script blocks are created by titling a codeblock as `JavaScript` or `JS`. The rendered codeblock will have run icon that executes the script when clicked.
 
-> [!NOTE]
-> The HTML `<script>` tag is disabled. The only way to run a script is by clicking the run icon of a JavaScript codeblock.
+Macros are created via the Macro manager (`...` > `Macros`), and can be activated via slash-commands in the editor, by typing `/`, a selection of macros will be displayed.
 
 ---
+- [Built in macros](#built-in-macros)
 - [UI Tools](#ui-tools)
 - [Document Functions](#document-functions)
 - [Memory Functions](#memory-functions)
@@ -15,6 +15,25 @@ Script blocks are created by titling a codeblock as `JavaScript` or `JS`. The re
 - [Date/Time Parsers](#datetime-parsers)
 
 ---
+
+## Built in macros
+
+| Command       | Description                              |
+| :-----------: | ---------------------------------------- |
+| `/abbr`       | Insert an abbreviation                   |
+| `/admonition` | Note, tip, warning, or important section |
+| `/code`       | Create a codeblock                       |
+| `/deflist`    | Insert a definition list                 |
+| `/details`    | Hidable content block                    |
+| `/embed`      | Embeded web content                      |
+| `/graph`      | Pie, bar or line chart                   |
+| `/link`       | Website URL or internal link             |
+| `/list`       | Ordered, Unordered or Task list          |
+| `/meta`       | Create a meta block                      |
+| `/resources`  | Pick items from your resources folder    |
+| `/table`      | Insert a table                           |
+| `/toc`        | Table of contents                        |
+| `/today`      | Today's date and time                    |
 
 ## UI Tools
 
@@ -74,6 +93,16 @@ insert("Hello World!", documentPosition.start);
 
 insert("Goodbye World!");
 // Inserts text at the bottom (default)
+```
+
+### `insertSnippet`
+
+Inserts a snippet that supports placeholder syntax like `${1:placeholder}`.
+
+**Example**
+
+```js
+insertSnippet("My name is ${1:Name}");
 ```
 
 ---
@@ -226,19 +255,6 @@ block.remove("intro-block");
 ## Field Functions
 
 Fields are HTML inputs inside the document.
-
-### Create Fields
-
-```js
-field.make.textbox("name", "Alice", 50); /*id, value, max lenght*/
-field.make.slider("volume", 30, 0, 100); /*id, value, min, max*/
-field.make.spinner("count", 1, 0, 10); /*id, value, min, max*/
-field.make.date("birthdate"); /*id*/
-field.make.time("alarm"); /*id*/
-field.make.select("options", ["A", "B", "C"], "B"); /*id, options, default*/
-```
-
----
 
 ### Manage Field Values
 
