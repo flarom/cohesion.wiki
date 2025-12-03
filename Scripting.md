@@ -2,6 +2,9 @@ Cohesion allows the use of scripts to create automations. With scripts, you can 
 
 Macros are created via the Macro manager (`...` > `Macros`), and can be activated via slash-commands in the editor, by typing `/`, a selection of macros will be displayed.
 
+> [!WARNING]
+> **NEVER** import a script made by someone you don't trust. Scripts have total access of the application front-end, and can be used maliciously.
+
 ---
 - [Built in macros](#built-in-macros)
 - [UI Tools](#ui-tools)
