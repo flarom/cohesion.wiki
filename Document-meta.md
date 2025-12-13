@@ -1,5 +1,3 @@
-# Document Metadata
-
 Document metadata provides structured information about a document, making it easier to organize, search, and display consistently across Cohesion.
 
 ---
