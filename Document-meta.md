@@ -152,7 +152,7 @@ Accepted values:
 * Images from Cohesion Resources
 * External URLs
 * Emojis
-* `<icon>` spans
+* `[icon:color]` spans
 
 ```markdown
 icon: resources/my-icon.png
