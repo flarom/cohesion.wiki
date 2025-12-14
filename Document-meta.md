@@ -224,8 +224,6 @@ Locked fields use static values and cannot be selected during metadata insertion
 author: John Author
 ```
 
----
-
 ### Editable Fields
 
 Editable fields use the syntax:
@@ -236,8 +234,6 @@ Editable fields use the syntax:
 
 * `n` defines the tab navigation order when editing metadata.
 * `default value` defines the default value.
-
----
 
 ### JavaScript Fields
 
