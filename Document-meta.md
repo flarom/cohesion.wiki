@@ -14,14 +14,14 @@ When inserted, Cohesion generates the following default metadata block:
 
 ```markdown
 «««
-title:        Document title
-author:       Author name
-date:         2025/12/13 12:43
-tags:         Uncategorized
-description:  No description provided
-color:        #3584e4
-banner:       cohesion/banners/1.png
-icon:         📄
+title:       Document title
+project:     Documents
+description: No description provided
+tags:        Uncategorized
+author:      Author name
+date:        2025/12/13 12:43
+icon:        📄
+banner:      cohesion/banners/1.png
 »»»
 ```
 
@@ -42,6 +42,60 @@ title: My new document
 **Search:**
 
 * Search by title using **Ctrl + K** and typing the document name.
+
+---
+
+### Project
+The `project` field groups documents logically inside the sidebar and search system.
+
+```markdown
+project: Cohesion Wiki
+```
+
+Project names are not case-sensitive and may include inline styling, [icons](https://fonts.google.com/icons) and color metadata.
+
+```markdown
+project: [paid:green] Finances
+```
+
+**Search:**
+
+* Prefix the search query with `/` to search by project.
+
+> [!NOTE]
+> This field may also be declared as `folder`.
+
+---
+
+### Description
+
+The `description` field provides a short summary of the document content.
+
+```markdown
+description: A quick description about this document
+```
+
+> [!NOTE]
+> This field may also be declared as `subject` or `comment`.
+
+---
+
+### Tags
+
+The `tags` field assigns categories to the document using short text labels.
+
+```markdown
+tags: example, metadata, cohesion
+```
+
+Tags must be separated by commas.
+
+**Search:**
+
+* Prefix the search query with `#` to search by tag.
+
+> [!NOTE]
+> `tags` can also be declared as `keywords`.
 
 ---
 
@@ -89,56 +143,24 @@ The default date format can be customized in **Settings**.
 
 ---
 
-### Tags
+### Icon
 
-The `tags` field assigns categories to the document using short text labels.
+The `icon` field defines the icon shown in the document header.
 
-```markdown
-tags: example, metadata, cohesion
-```
+Accepted values:
 
-Tags must be separated by commas.
-
-**Search:**
-
-* Prefix the search query with `#` to search by tag.
-
-> [!NOTE]
-> `tags` can also be declared as `keywords`.
-
----
-
-### Description
-
-The `description` field provides a short summary of the document content.
+* Images from Cohesion Resources
+* External URLs
+* Emojis
+* `<icon>` spans
 
 ```markdown
-description: A quick description about this document
-```
-
-> [!NOTE]
-> This field may also be declared as `subject` or `comment`.
-
----
-
-### Color
-
-The `color` field defines the accent color used for the document in the sidebar.
-
-Supported formats:
-
-* Color names
-* HEX
-* RGB
-* HSL
-
-Examples:
-
-```markdown
-color: orange
-color: #ff4500
-color: rgb(255, 69, 0)
-color: hsl(16, 100%, 50%)
+icon: resources/my-icon.png
+icon: https://placewaifu.com/image/64
+icon: :cow:
+icon: [raven]
+icon: [raven:blue]
+icon: [raven:#3366ff]
 ```
 
 ---
@@ -166,52 +188,39 @@ banner: 🐮 :fox_face:
 
 ---
 
-### Icon
-
-The `icon` field defines the icon shown in the document header.
-
-Accepted values:
-
-* Images from Cohesion Resources
-* External URLs
-* Emojis
-* `<icon>` spans
-
-```markdown
-icon: resources/my-icon.png
-icon: https://placewaifu.com/image/64
-icon: :cow:
-icon: <icon>raven</icon>
-```
-
----
-
 ## Editing the Meta Block
 
 You can customize the default metadata template via **Settings → Document Metadata**.
 
 ### Default Template
 
-```javascript
+```yaml
 title:       ~{1:${getFileTitle(index) || "New document"}}
-author:      ~{2:Author name}
-date:        ${strftime(Settings.getSetting("dateFormat", "%Y/%m/%d %H:%M"))}
-tags:        ~{3:Uncategorized}
-description: ~{4:No description provided}
-color:       ~{5:${'#'+Math.floor(Math.random()*16777215).toString(16).padStart(6,'0')}}
-banner:      ~{6:cohesion/banners/1.png}
+project:     ~{2:Documents}
+description: ~{3:No description provided}
+tags:        ~{4:Uncategorized}
+author:      ~{5:Author name}
+date:        ~{6:${strftime(Settings.getSetting("dateFormat", "%Y/%m/%d %H:%M"))}}
 icon:        ~{7:📄}
+banner:      ~{8:cohesion/banners/1.png}
+#language:    ~{9:Blank}
+#license:     ~{10:Blank}
+#source:      ~{11:Blank}
 ```
 
 ---
 
 ## Field Types
 
+### Commented Fields
+
+Commented fields start with `#` and don't show up when inserting metadata.
+
 ### Locked Fields
 
 Locked fields use static values and cannot be selected during metadata insertion. They are useful for fields like `author`.
 
-```javascript
+```yaml
 author: John Author
 ```
 
@@ -221,7 +230,7 @@ author: John Author
 
 Editable fields use the syntax:
 
-```
+```yaml
 ~{n: default value}
 ```
 
@@ -234,11 +243,11 @@ Editable fields use the syntax:
 
 JavaScript fields are evaluated dynamically using:
 
-```
+```yaml
 ${...}
 ```
 
-They allow generating values such as timestamps, random colors, or computed titles.
+They allow generating dinamic values based on any condition.
 
 > [!WARNING]
 > Don't use pre-built metadata blocks you don't trust, JavaScript Fields can execute unwanted abritrary code.
