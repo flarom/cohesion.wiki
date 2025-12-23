@@ -4,7 +4,7 @@ Rather than being part of the main application, Cohi-tan is intentionally kept o
 
 Her design is based on Cohesion’s brand. She uses the same colors as the project’s logo, and her outfit mixes typical office secretary clothing with a light idol influence. This page is her complete refsheet.
 
-![Cohi-tan reference sheet](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)
+[![Cohi-tan reference sheet](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)
 
 1. [Eyes and glasses](#eyes-and-glasses)
 2. [Gloves, hands and nails](#gloves-hands-and-nails)
