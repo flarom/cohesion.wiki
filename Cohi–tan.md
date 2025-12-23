@@ -1,4 +1,10 @@
-![Cohi-tan reference sheet](https://github.com/user-attachments/assets/ec228176-7c7c-4021-83bb-38048b4ea4d2)
+Cohi-tan exists as a light-hearted mascot inspired by the tradition of [OS-tans](https://en.wikipedia.org/wiki/OS-tan), where software and systems are personified as characters.
+
+Rather than being part of the main application, Cohi-tan is intentionally kept out of the core interface. She may appear only in peripheral places such as documentation, or error pages. This allows the project to retain a clean, professional editor experience without being *weebfied*, visual distraction or tonal interference.
+
+Her design is based on Cohesion’s brand. She uses the same colors as the project’s logo, and her outfit mixes typical office secretary clothing with a light idol influence. This page is her complete refsheet.
+
+![Cohi-tan reference sheet](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)
 
 1. [Eyes and glasses](#eyes-and-glasses)
 2. [Gloves, hands and nails](#gloves-hands-and-nails)
