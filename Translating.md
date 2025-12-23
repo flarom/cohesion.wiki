@@ -1,6 +1,6 @@
 > [!WARNING]
 > Cohesion translations are still in development
-> ### We are not accepting translations at the moment.
+> ### >>We are not accepting translations at the moment.<<
 > The localization format is still incomplete and may change in the future, rendering translations created now with little to no use.
 
 # Contributing translations
