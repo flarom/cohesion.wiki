@@ -66,7 +66,7 @@ Example:
   "name": "Portuguese (Brazil)",
   "nativeName": "Português do Brasil",
   "direction": "ltr",
-  "status": "in progress",
+  "status": "30%",
   "translators": [
     {
       "name": "Your Name",
@@ -80,8 +80,11 @@ Example:
 }
 ```
 
+* `code` must be according with the [ISO 639-1 Language Codes](https://www.w3schools.com/tags/ref_language_codes.asp)
 * `name` must be in English
 * `nativeName` must be written in the language itself
+* `direction` describes which direction is text written, `ltr` means **left to right** and `rtl` means **right to left**
+* `status` is completely arbitrary, just a number that roughly describes how complete is the translation
 * Add yourself to `translators` if you contribute
 
 ---
