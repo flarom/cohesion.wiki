@@ -4,7 +4,7 @@ Rather than being part of the main application, Cohi-tan is intentionally kept o
 
 Her design is based on Cohesion’s brand. She uses the same colors as the project’s logo, and her outfit mixes typical office secretary clothing with a light idol influence. This page is her complete refsheet.
 
-[![Cohi-tan reference sheet](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)
+[![Character reference sheet showing Cohi-tan, a stylized anime mascot character, presented in three views: front, side, and back. She has short dark hair with a small ahoge, wears round glasses, and is dressed in a black office-style dress with blue accents and a blue bow at the collar. The outfit includes short puff sleeves, a belted waist, a pleated skirt with blue trim, black gloves, thigh-high stockings, and black high heels.](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)](https://github.com/user-attachments/assets/13266102-47c8-417f-906e-2be03e293ef3)
 
 1. [Eyes and glasses](#eyes-and-glasses)
 2. [Gloves, hands and nails](#gloves-hands-and-nails)
