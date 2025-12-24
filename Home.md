@@ -185,7 +185,7 @@ Learn how to create vector based charts and graphs
             <tr>
                 <td><a href="https://github.com/flarom/cohesion/wiki/Basic-Markdown-Syntax#imagesmultimidea">Image/Multimidea</a></td>
                 <td><code>![alt text](image.png)</code></td>
-                <td><img src="https://placewaifu.com/image/200" alt="alt text"></td>
+                <td><img width="200" height="200" alt="128" src="https://github.com/user-attachments/assets/dfd7d10f-d036-437f-af0e-f7bfa927be31" /></td>
             </tr>
             <tr>
                 <td><a href="https://github.com/flarom/cohesion/wiki/Extended-Markdown-Syntax#tables">Table</a></td>
