@@ -15,7 +15,7 @@ Her design is based on Cohesion’s brand. She uses the same colors as the proje
 6. [Shoes](#shoes)
 
 ## Design standards
-These are standards used in official art, they're not requirements, but are standardized for all official artworks.
+These are standards used in official art, they're not requirements, but are used on all official artworks.
 
 ### Resolution and aspect ratio
 - Images must be in 4K (3840\*2160), they can be later compressed into smaller resolotions.
