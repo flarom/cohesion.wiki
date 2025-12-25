@@ -29,8 +29,8 @@ Some colors are standardized, such as:
 - `#FFC3C3` for **shading skin** in a `multiply` layer.
 - `#3A87B2` for **shading blue materials** in a `multiply` layer.
 - `#AFAFAF` for **shading gray materials** in a `multiply` layer.
-- `#FFFFFF` for **highlights** in a `overlay` layer.
-- `#FFFFFF` for **latex highlights** in a `normal` layer.
+- `#FFFFFF` for **highlights** in a **overlay** layer.
+- `#FFFFFF` for **latex highlights** in a **normal** layer.
 
 ## Face, eyes and glasses
 [<img width='240' src='https://github.com/user-attachments/assets/dfd7d10f-d036-437f-af0e-f7bfa927be31'/>](https://github.com/user-attachments/assets/dfd7d10f-d036-437f-af0e-f7bfa927be31)
@@ -43,6 +43,8 @@ Cohi-tan wears dark blue (`#192028`) round glasses. The lens layer is set to aro
 
 ## Gloves, hands and nails
 [<img width='240' src='https://github.com/user-attachments/assets/6634aced-315e-4e32-9949-0cff7c0d87d5'/>](https://github.com/user-attachments/assets/6634aced-315e-4e32-9949-0cff7c0d87d5)
+
+Cohi-tan wears long gloves that are depicted as latex and regular fabric depending on artistic preference. The hands are kept simple and clean, since they're almost hidden by her gloves. Her nails are painted `#5f9bd3` blue.
 
 ## Dress top
 _art incomplete :P_
