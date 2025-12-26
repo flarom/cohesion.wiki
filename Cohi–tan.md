@@ -1,4 +1,4 @@
-Cohi-tan exists as a light-hearted mascot inspired by the tradition of [OS-tans](https://en.wikipedia.org/wiki/OS-tan), where software and systems are personified as characters.
+Cohi-tan exists as a light-hearted mascot inspired by the concept of [OS-tans](https://en.wikipedia.org/wiki/OS-tan), where software and systems are personified as characters.
 
 Rather than being part of the main application, Cohi-tan is intentionally kept out of the core interface. She may appear only in peripheral places such as documentation, or error pages. This allows the project to retain a clean, professional editor experience without being *weebfied*, visual distraction or tonal interference.
 
