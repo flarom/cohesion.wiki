@@ -42,7 +42,7 @@ Her eyes use `#0F1822` as their base color, resulting in a deep, muted blue. Thi
 Cohi-tan wears dark blue (`#192028`) round glasses. The lens layer is set to around **25% opacity**; when viewed at **100% opacity**, it reveals a vertical gradient where white (`#FFFFFF`) sits at the bottom and `#5F9BD3` blue at the top. An additional layer adds a solid white highlight along the top edge of the lens at **100% opacity**, defining the lens boundary, since the glasses frame does not appear on the upper side.
 
 ## Gloves, hands and nails
-[<img width='240' src='https://github.com/user-attachments/assets/6634aced-315e-4e32-9949-0cff7c0d87d5'/>](https://github.com/user-attachments/assets/6634aced-315e-4e32-9949-0cff7c0d87d5)
+[<img width='240' src='https://github.com/user-attachments/assets/169be514-707e-4203-a873-22f0621f4294'/>](https://github.com/user-attachments/assets/169be514-707e-4203-a873-22f0621f4294)
 
 Cohi-tan wears long gloves that are depicted as latex and regular fabric depending on artistic preference. The hands are kept simple and clean, since they're almost hidden by her gloves. Her nails are painted `#5f9bd3` blue.
 
