@@ -50,7 +50,11 @@ Cohi-tan wears long gloves that are depicted as latex and regular fabric dependi
 _art incomplete :P_
 
 ## Dress skirt and belt
-[<img width='240' src='https://github.com/user-attachments/assets/986f4eee-3f2e-4a6b-b02a-2992194eb2f9'/>](https://github.com/user-attachments/assets/986f4eee-3f2e-4a6b-b02a-2992194eb2f9)
+[<img width='240' src='https://github.com/user-attachments/assets/e5b69e8c-2da0-4c86-b83c-09750e632c92'/>](https://github.com/user-attachments/assets/e5b69e8c-2da0-4c86-b83c-09750e632c92)
+
+Her dress skirt is composed of two fabric layers. The outer black skirt, accented with blue lines, is pleated and slightly longer, forming the main silhouette. Underneath it sits a shorter blue mini-skirt that adds contrast and visual depth. The outer layer features two front slits that reveal the inner mini-skirt.
+
+At her waist, Cohi-tan wears a belt rendered as latex, finished with a simple metal buckle. It visually contrasts with the fabric dress through sharper highlights and a more reflective surface. The belt helps define her waistline, adds more depth, and breaks the vertical flow of the dress.
 
 ## Stockings
 _art incomplete :P_
