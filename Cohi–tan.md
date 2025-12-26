@@ -50,7 +50,7 @@ Cohi-tan wears long gloves that are depicted as latex and regular fabric dependi
 _art incomplete :P_
 
 ## Dress skirt and belt
-_art incomplete :P_
+[<img width='240' src='https://github.com/user-attachments/assets/986f4eee-3f2e-4a6b-b02a-2992194eb2f9'/>](https://github.com/user-attachments/assets/986f4eee-3f2e-4a6b-b02a-2992194eb2f9)
 
 ## Stockings
 _art incomplete :P_
