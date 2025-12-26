@@ -33,7 +33,7 @@ Some colors are standardized, such as:
 - `#FFFFFF` for **latex highlights** in a **normal** layer.
 
 ## Face, eyes and glasses
-[<img width='240' src='https://github.com/user-attachments/assets/dfd7d10f-d036-437f-af0e-f7bfa927be31'/>](https://github.com/user-attachments/assets/dfd7d10f-d036-437f-af0e-f7bfa927be31)
+[<img width='240' src='https://github.com/user-attachments/assets/38592dbe-ac2b-49a7-b340-e4324af2c617'/>](https://github.com/user-attachments/assets/38592dbe-ac2b-49a7-b340-e4324af2c617)
 
 Cohi-tan has short, gray-colored hair -- not because she is old, but simply because she likes it that way. Her hair color is `#6D6B6D`, with shadows applied using `#AFAFAF`. Her haircut is complemented with a big ahoge on top!
 
