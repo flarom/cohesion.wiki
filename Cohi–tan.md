@@ -46,6 +46,8 @@ Cohi-tan wears dark blue (`#192028`) round glasses. The lens layer is set to aro
 
 Cohi-tan wears long gloves that are depicted as latex and regular fabric depending on artistic preference. The hands are kept simple and clean, since they're almost hidden by her gloves. Her nails are painted `#5f9bd3` blue.
 
+She can also be depicted without gloves.
+
 ## Dress top
 _art incomplete :P_
 
