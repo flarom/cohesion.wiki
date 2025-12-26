@@ -4,7 +4,7 @@ Rather than being part of the main application, Cohi-tan is intentionally kept o
 
 Her design is based on Cohesion's brand. She uses the same colors as the project's logo, and her outfit mixes typical office secretary clothing with a light idol influence. This page is her complete refsheet.
 
-[![Character reference sheet showing Cohi-tan, a stylized anime mascot character, presented in three views: front, side, and back. She has short dark hair with a small ahoge, wears round glasses, and is dressed in a black office-style dress with blue accents and a blue bow at the collar. The outfit includes short puff sleeves, a belted waist, a pleated skirt with blue trim, black gloves, thigh-high stockings, and black high heels.](https://github.com/user-attachments/assets/d3db068f-46ac-4b17-a896-bdf89e0aba1b)](https://github.com/user-attachments/assets/d3db068f-46ac-4b17-a896-bdf89e0aba1b)
+[![Character reference sheet showing Cohi-tan, a stylized anime mascot character, presented in three views: front, side, and back. She has short dark hair with a small ahoge, wears round glasses, and is dressed in a black office-style dress with blue accents and a blue bow at the collar. The outfit includes short puff sleeves, a belted waist, a pleated skirt with blue trim, black gloves, thigh-high stockings, and black high heels.](https://github.com/user-attachments/assets/2bd333aa-390b-477f-89c4-93fba35606f2)](https://github.com/user-attachments/assets/2bd333aa-390b-477f-89c4-93fba35606f2)
 
 0. [Design standards](#design-standards)
 1. [Face, eyes and glasses](#face-eyes-and-glasses)
@@ -27,7 +27,7 @@ These are standards used in official art, they're not requirements, but are used
 Some colors are standardized, such as:
 - `#46101A` for **outlines**.
 - `#FFC3C3` for **shading skin** in a `multiply` layer.
-- `#3A87B2` for **shading blue materials** in a `multiply` layer.
+- `#94BFF2` for **shading blue materials** in a `multiply` layer.
 - `#AFAFAF` for **shading gray materials** in a `multiply` layer.
 - `#FFFFFF` for **highlights** in a **overlay** layer.
 - `#FFFFFF` for **latex highlights** in a **normal** layer.
