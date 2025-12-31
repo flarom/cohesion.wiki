@@ -52,7 +52,7 @@ The `project` field groups documents logically inside the sidebar and search sys
 project: Cohesion Wiki
 ```
 
-Project names are not case-sensitive and may include inline styling, [icons](https://fonts.google.com/icons) and color metadata.
+Project names are not case-sensitive and may include [icons](https://fonts.google.com/icons) and color data.
 
 ```markdown
 project: [paid:green] Finances
