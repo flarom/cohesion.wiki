@@ -1,3 +1,5 @@
+Date and time can be customized on Cohesion using [strftime](https://strftime.org/), it's used on document metadata and when dates are inserted on the document via the `/today` slash command, the `F6` keybind or the 📎 Insert menu.
+
 ## General use
 | Code  | Example   | Description                               |
 | ----- | --------- | ----------------------------------------- |
