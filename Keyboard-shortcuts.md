@@ -59,7 +59,7 @@
 | `CTRL` `G`   | Go to line              |
 | `CTRL` `F`   | Search term             |
 | `CTRL` `H`   | Search and replace term |
-| `CTRL` `E`   | Search documents        |
+| `CTRL` `K`   | Search documents        |
 
 # Insert
 
